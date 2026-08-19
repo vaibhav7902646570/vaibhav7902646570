@@ -5,11 +5,11 @@ MSc in Data Science & Artificial Intelligence with
 Distinction from the University of Liverpool.
 
 I got into data science through a genuine curiosity about 
-statistics and probability. That led me 
-naturally toward machine learning, and from there into the 
+statistics and probability. That led me naturally toward machine learning, and from there into the 
 rapidly evolving world of large language models and 
-generative AI.
----
+generative AI
+
+
 
 ### What I've Built
 
